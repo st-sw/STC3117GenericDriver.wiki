@@ -90,7 +90,7 @@ For best accuracy, the fuel gauge must be soldered the closest possible to the b
 The State of charge accuracy is partly based on Voltage and Current monitoring. 
 But it is dependents on HW implementation and layout, resistor precision, and SW implementation.
 
-If you follow ST recommendation, you can achieve less than 1% accuracy with simple charge/discharge cycle.  
+If you follow ST recommendation, you can achieve less than 1% accuracy with standard charge/discharge cycle.  
 With more complex charge/discharge patterns (like several consecutive charges and discharges, without waiting for a full charge or full discharge), you can reach an accuracy of less than 3%.
 
 ### > What are the main features of STC3115 ?
