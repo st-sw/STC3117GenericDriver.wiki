@@ -15,7 +15,7 @@ The STC3117 is an improved version of STC3115. Here are the main advantages:
 -	The average current computation is now implemented in hardware
 -	There is more automatic measurements at battery insertion (Voltage, current and temperature) compare to Voltage only for previous IC.
 -	The OCV reference curve is now fully customizable. So it provides more flexibility with various kind of battery characteristics.
--	The pins used for battery detection and charger control are now independent (BATD and CD pins). It simplifies the IC implementation.
+-	The pins used for battery detection and charger control are now independent (BATD and CD pins). So you can disabled one feature, but still use the other feature.
 
 #### Note: 
 To take into account the new features of STC3117, you cannot re-use the exact same software drivers from STC3115. But you should use the STC3117 drivers available online.
