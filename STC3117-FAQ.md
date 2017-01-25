@@ -46,13 +46,13 @@ Other built-in features:
 - Battery Voltage & current
 - Temperature   
    
-'
+.
 > Monitoring method:
 - Coulomb Counter Algorithm
 - Voltage Mode Algorithm
 - Voltage Measurement  
-  
-'
+
+.
 > Advanced features:
 - End of charge detection
 - Early empty
@@ -62,7 +62,7 @@ Other built-in features:
 - State of health
 - Average current
 
-   
+#
    
 ## General
 
@@ -86,8 +86,8 @@ But the Voltage monitoring at the resistor terminal is still 0.25%.
 
 For best accuracy, the fuel gauge must be soldered the closest possible to the battery.
 
-### > What is the State of Charge accuracy ?
-The State of charge accuracy is a partly based on Voltage and Current monitoring. 
+### > What is the State of Charge (SoC) accuracy ?
+The State of charge accuracy is partly based on Voltage and Current monitoring. 
 But it is dependents on HW implementation and layout, resistor precision, and SW implementation.
 
 If you follow ST recommendation, you can achieve less than 1% accuracy with simple charge/discharge cycle.  
