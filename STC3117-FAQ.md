@@ -201,10 +201,6 @@ The REG_CURRENT_THRES register contains the threshold value when it switches fro
 
 You can read register REG_GG_VM to check which mode is currently used by the algorithm.
 
-### > Do I need to change the CC_CNF register during monitoring of the battery ?
-CC_CNF is fixed and does not need to be change on short term. It can be updated on long term to fit with battery aging.
-
-By default, CC_CNF value has to be set with the equation  mentioned in the datasheet to be in line with the fresh battery parameters.
 
 ### > How to improve the initial battery accuracy ?
 - Do not charge the battery at the same time than Gas gauge perform the 1st measurements.
