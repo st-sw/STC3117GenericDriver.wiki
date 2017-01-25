@@ -18,7 +18,7 @@ The STC3117 is an improved version of STC3115. Here are the main advantages:
 -	The pins used for battery detection and charger control are now independent (BATD and CD pins). It simplifies the IC implementation.
 
 #### Note: 
-To take into account the new features of STC3117, you cannot re-use the same software drivers from STC3115. But you should use the STC3117 drivers available online.
+To take into account the new features of STC3117, you cannot re-use the exact same software drivers from STC3115. But you should use the STC3117 drivers available online.
 
 ### > Why using ST parts?
 Main advantages compare to other fuel gauges:
