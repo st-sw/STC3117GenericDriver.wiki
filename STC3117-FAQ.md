@@ -13,49 +13,57 @@ The STC3117 is an improved version of STC3115. Here are the main advantages:
 -	Lower power consumption
 -	Improved OptimGauge™ algorithm, with continuous SOC correction for better accuracy
 -	The average current computation is now implemented in hardware
--	There is more automatic measurements at battery insertion (Voltage, current and temperature) compare to only Voltage for previous IC.
+-	There is more automatic measurements at battery insertion (Voltage, current and temperature) compare to Voltage only for previous IC.
 -	The OCV reference curve is now fully customizable. So it provides more flexibility with various kind of battery characteristics.
 -	The pins used for battery detection and charger control are now independent (BATD and CD pins). It simplifies the IC implementation.
-Note: To take into account the new features of STC3117, you cannot re-use the same software drivers from STC3115. But you should use the STC3117 drivers available online.
+
+#### Note: 
+To take into account the new features of STC3117, you cannot re-use the same software drivers from STC3115. But you should use the STC3117 drivers available online.
 
 ### > Why using ST parts?
 Main advantages compare to other fuel gauges:
--	Stable and robust algorithm, better accuracy: There is no SOC jump observed during full charge/discharge cycles. (i.e. it provides a linear SOC)
+-	Stable and robust algorithm, better accuracy: There is no SOC jump observed during full charge/discharge cycles. (i.e. it provides a linear SOC)  
 Whereas SOC jump is an issue often seen with competitors IC during complex charge/discharge use cases (like charging for 5 min, then discharging for 30 min, then charging for 15 min, then discharging for 10 min, etc …)
 -	Provide both voltage sensing and current sensing
 -	Low cost sensing Resistor (2% tolerance or better), can be omitted in voltage-only mode
 -	Scalable accuracy : Several accuracy modes depending on System state or CPU capability
 -	Competitive price
+
 Specificities:
 -	Architecture: 
-It is a system side Battery Fuel gauge IC. 
-The IC is designed to be controller by a SW driver in the App Processor or MCU hub. This provides more flexibility at the compromise of increasing the complexity of the first time IC implementation, compared to a fuel gauge with embedded controller.
+It is a system side Battery Fuel gauge IC.  
+The IC is designed to be controller by a SW driver in the App Processor or Microcontroller based sensor hub. This provides more flexibility at the compromise of increasing the complexity of the first time IC implementation, compared to a fuel gauge with embedded controller.
 -	ST Fuel gauge devices can support Single Cell & Parallel Cells
 -	Multi cells (2S/3S) can be handled following a specific design implementation
 
-
+-
 Other built-in features:
--	Fuel Gauging
-Time to Empty predictions
-Remaining Battery capacity
-State of Charge
-Battery Voltage & current
-Temperature
-Monitoring method:
-Coulomb Counter Algorithm
-Voltage Mode Algorithm
-Voltage Measurement
 
-Advanced features
-  End of charge detection
-  Early empty
-  Battery presence detection
-  Battery charger control
-  Battery failed/missing alarm
-  State of health
-  Average current
+>  Fuel Gauging:
+- Time to Empty predictions
+- Remaining Battery capacity
+- State of Charge
+- Battery Voltage & current
+- Temperature   
+   
+'
+> Monitoring method:
+- Coulomb Counter Algorithm
+- Voltage Mode Algorithm
+- Voltage Measurement  
+  
+'
+> Advanced features:
+- End of charge detection
+- Early empty
+- Battery presence detection
+- Battery charger control
+- Battery failed/missing alarm
+- State of health
+- Average current
 
-
+   
+   
 ## General
 
 ### > What is the battery SOC ?
